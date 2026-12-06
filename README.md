@@ -162,6 +162,7 @@ Generation and Iterative Editing [Github](https://github.com/ldzhangyx/loop-copi
 #### Multi-Agent
 
 - [**MP5**](https://arxiv.org/pdf/2312.07472.pdf) - MP5: A Multi-modal Open-ended Embodied System in Minecraft via Active Perception [Github](https://github.com/IranQin/MP5)
+- [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured CSV datasets with source URLs for AI agents and data pipelines.
 ![Star](https://img.shields.io/github/stars/IranQin/MP5.svg?style=social&label=Star)
 
 - [**MemoDroid**](https://arxiv.org/pdf/2312.03003.pdf) - Explore, Select, Derive, and Recall: Augmenting LLM with Human-like Memory for Mobile Task Automation
